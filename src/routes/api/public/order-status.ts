@@ -223,7 +223,7 @@ export const Route = createFileRoute("/api/public/order-status")({
             tradeline_id: item.tradeline_id,
 
             tradeline_snapshot:
-              (item.tradeline_snapshot ?? {}) as Json,
+              (item.tradeline_snapshot ?? {}) as NonNullable<Json>,
 
             au_ciphertext:
               item.au_ciphertext ?? "",
