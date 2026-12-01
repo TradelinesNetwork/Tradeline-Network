@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.17"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -30,6 +30,7 @@ export type Database = {
           tier: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           business_name: string
           contact_name: string
@@ -69,16 +70,17 @@ export type Database = {
           id: string
           order_id: string
           tradeline_id: string
-          tradeline_snapshot: Json
+          tradeline_snapshot: NonNullable<Json>
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           au_ciphertext: string
           created_at?: string
           id?: string
           order_id: string
           tradeline_id: string
-          tradeline_snapshot: Json
+          tradeline_snapshot: NonNullable<Json>
           user_id: string
         }
         Update: {
@@ -87,7 +89,7 @@ export type Database = {
           id?: string
           order_id?: string
           tradeline_id?: string
-          tradeline_snapshot?: Json
+          tradeline_snapshot?: NonNullable<Json>
           user_id?: string
         }
         Relationships: [
@@ -127,6 +129,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_age_years?: number | null
           au_quantity?: number | null
@@ -192,6 +195,7 @@ export type Database = {
           user_id: string
           welcome_email_sent_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string
@@ -231,6 +235,7 @@ export type Database = {
           user_id: string | null
           utilization_pct: number | null
         }
+        ComputedFields: never
         Insert: {
           bank_name: string
           card_age_years?: number | null
@@ -272,6 +277,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
