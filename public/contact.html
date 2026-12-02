@@ -9,11 +9,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2">
 <link rel="manifest" href="assets/site.webmanifest?v=2">
 <meta name="theme-color" content="#0b2a5b">
-<meta name="description" content="Questions about tradeline posting time, reporting dates, refunds or the broker program? Contact the Tradelines Network support team.">
-<meta property="og:title" content="Contact Tradelines Network – Tradeline Support">
-<meta property="og:description" content="Questions about tradeline posting time, reporting dates, refunds or the broker program? Contact the Tradelines Network support team.">
-<meta name="twitter:card" content="summary">
-<title>Contact Tradelines Network – Tradeline Support</title>
+<meta name="description" content="Contact Tradelines Network about orders, reporting dates, non-posting reviews, selling authorized user spots or the tradeline broker program.">
+<meta property="og:title" content="Contact Tradelines Network | Tradeline Support">
+<meta property="og:description" content="Contact Tradelines Network about orders, reporting dates, non-posting reviews, selling authorized user spots or the tradeline broker program.">
+<meta name="twitter:card" content="summary_large_image">
+<title>Contact Tradelines Network | Tradeline Support</title>
 
 
 <style>
@@ -218,17 +218,16 @@ footer{background:#080A14;color:rgba(255,255,255,0.6);padding:70px 24px 32px}
 <meta property="og:url" content="https://www.tradelinesnetwork.trade/contact.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tradelinesnetwork.trade/"}, {"@type": "ListItem", "position": 2, "name": "Contact Tradelines Network", "item": "https://www.tradelinesnetwork.trade/contact.html"}]}</script>
+<meta property="og:type" content="website">
+<meta name="twitter:title" content="Contact Tradelines Network | Tradeline Support">
+<meta name="twitter:description" content="Contact Tradelines Network about orders, reporting dates, non-posting reviews, selling authorized user spots or the tradeline broker program.">
 </head>
 <body>
 
-<div id="pageContent"><!-- content injected by JS --></div>
+<div id="pageContent">
 
-<script>
-// Detect which page we are and render accordingly
-const page = window.location.pathname.split('/').pop().replace('.html','') || 'about';
-
-const HEADER = `
-<div class="topbar"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg> Secure crypto checkout · Authorized user tradelines from top U.S. banks · <a href="marketplace.html">Browse tradelines</a></div>
+    
+<div class="topbar"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="4" y="10.5" width="16" height="10.5" rx="2"></rect><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"></path></svg> Secure crypto checkout · Authorized user tradelines from top U.S. banks · <a href="marketplace.html">Browse tradelines</a></div>
 <header>
   <nav>
     <a href="index.html" class="logo"><div class="logo-icon"><img src="assets/logo-mark.png" alt="" width="30" height="30"></div>Tradelines <span>Network</span></a>
@@ -247,114 +246,20 @@ const HEADER = `
           <a href="blog.html">Knowledge Center</a>
         </div>
       </li>
-      <li class="${page==='about'?'active':''}"><a href="about.html">About</a></li>
-      <li class="${page==='contact'?'active':''}"><a href="contact.html">Contact</a></li>
+      <li class=""><a href="about.html">About</a></li>
+      <li class="active"><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="marketplace.html" class="cart-btn"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2h11l2-8H6.2"/></svg> <span class="cart-count" id="cartCount">0</span></a>
+    <a href="cart.html" class="cart-btn" aria-label="View shopping cart" title="View shopping cart"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="10" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle><path d="M2.5 3.5h2.6l2.4 11.2h11l2-8H6.2"></path></svg> <span class="cart-count" id="cartCount">0</span></a>
     <a href="marketplace.html" class="nav-cta">View Tradelines</a>
-    <div class="hamburger" onclick="openMenu()"><span></span><span></span><span></span></div>
+    <div class="hamburger" onclick="openMenu()" role="button" tabindex="0" aria-label="Open navigation" aria-controls="mobileNav" aria-expanded="false"><span></span><span></span><span></span></div>
   </nav>
 </header>
-<div class="mobile-nav" id="mobileNav">
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Site navigation">
   <button class="mobile-nav-close" onclick="closeMenu()">✕</button>
   <a href="index.html">Home</a><a href="marketplace.html">Buy Tradelines</a>
   <a href="sell.html">Sell Tradelines</a><a href="brokers.html">Brokers</a>
   <a href="resources.html">Resources</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-</div>`;
-
-const FOOTER = `
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="logo" style="color:var(--white)"><div class="logo-icon"><img src="assets/logo-mark.png" alt="" width="30" height="30"></div>Tradelines <span>Network</span></a>
-        <p>Tradelines Network is a fintech platform dedicated to equal credit access. Licensed · Compliant · Transparent.</p>
-        <div class="footer-contact">
-          <div><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> <strong>1800 Vine St, Suite 220, Los Angeles, CA 90028</strong></div>
-          <div><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="2.8" y="5" width="18.4" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg> <strong>marketplacetradeline@gmail.com</strong></div>
-        </div>
-        <div class="footer-socials"></div>
-      </div>
-      <div class="footer-col"><h4>Services</h4><ul><li><a href="marketplace.html">Buy Tradelines</a></li><li><a href="extension.html">Buy Extension</a></li><li><a href="sell.html">Sell Tradelines</a></li><li><a href="brokers.html">Broker Program</a></li></ul></div>
-      <div class="footer-col"><h4>Resources</h4><ul><li><a href="resources.html">What Are Tradelines?</a></li><li><a href="resources.html">Buyer's Guide</a></li><li><a href="resources.html">FAQs</a></li><li><a href="blog.html">Knowledge Center</a></li></ul></div>
-      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html#privacy">Privacy Policy</a></li><li><a href="legal.html#terms">Terms & Conditions</a></li></ul></div>
-    </div>
-    <div class="footer-bottom">
-      <div>©2026 Tradelines Network LLC. All Rights Reserved. We do not sell tradelines in Georgia.</div>
-      <div style="display:flex;gap:20px"><a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a><a href="legal.html#fraud">Fraud</a></div>
-    </div>
-  </div>
-</footer>`;
-
-const PAGES = {
-  about: `
-    ${HEADER}
-    <section class="page-hero">
-      <img class="page-hero-bg" src="assets/images/cart-checkout.jpg" alt="" aria-hidden="true">
-      <div class="page-hero-overlay"></div>
-<div class="page-hero-inner">
-        <div class="breadcrumb"><a href="index.html">Home</a><span>›</span>About Us</div>
-        <h2 class="as-h1">We believe everyone deserves access to credit opportunity</h2>
-        <p>Tradelines Network was built on a simple conviction: the credit system should work for everyone — not just those who already have connections.</p>
-      </div>
-    </section>
-    <section class="section">
-      <div class="section-inner">
-        <div class="mission-grid">
-          <div class="mission-content">
-            <span class="section-tag">Our Mission</span>
-            <h2 class="section-title">Leveling the credit playing field</h2>
-            <p>For decades, authorized user tradelines have helped families with existing credit relationships build strong credit profiles for their children, spouses, and close associates. The practice is legal, recognized by FICO, and deeply embedded in how the U.S. credit system works.</p>
-            <p>But access to this tool has always been gated by who you know — not by who you are. <strong>Tradelines Network changes that.</strong> We created a transparent, technology-powered marketplace that gives any American the ability to access the same credit-building strategies that wealthy families have always used quietly.</p>
-            <p>We're not a credit repair company. We don't make promises we can't keep. We provide a real service, with transparent inventory, verified card holders, and an iron-clad posting guarantee. No gimmicks. No upsells. Just access.</p>
-            <div class="mission-stats">
-              <div class="mission-stat"><div class="mission-stat-num">200+</div><div class="mission-stat-label">Tradelines Available</div></div>
-              <div class="mission-stat"><div class="mission-stat-num">13</div><div class="mission-stat-label">Card Issuers</div></div>
-              <div class="mission-stat"><div class="mission-stat-num">7+</div><div class="mission-stat-label">Years in Operation</div></div>
-              <div class="mission-stat"><div class="mission-stat-num">500+</div><div class="mission-stat-label">Broker Partners</div></div>
-            </div>
-          </div>
-          <div>
-            <div class="fact-sheet">
-              <div class="fact-sheet-title">Company Facts</div>
-              <div style="display:flex;flex-direction:column;gap:20px">
-                <div class="fact-row"><div class="fact-key">Founded</div><div class="fact-val">2018</div></div>
-                <div class="fact-row"><div class="fact-key">Headquarters</div><div class="fact-val">Los Angeles, CA</div></div>
-                <div class="fact-row"><div class="fact-key">Business License</div><div class="fact-val">TLM-2024-US-001</div></div>
-                <div class="fact-row"><div class="fact-key">Payment Accepted</div><div class="fact-val">Cryptocurrency Only</div></div>
-                <div class="fact-row"><div class="fact-key">Restrictions</div><div class="fact-val">No sales to Georgia</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="section surface-section">
-      <div class="section-inner">
-        <div style="text-align:center;margin-bottom:56px"><span class="section-tag">Our Values</span><h2 class="section-title">What we stand for</h2></div>
-        <div class="values-grid">
-          <div class="value-card"><div class="value-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></div><div class="value-title">Radical Transparency</div><p class="value-desc">Every tradeline listing shows exact credit limits, opening dates, purchase deadlines, and reporting windows. No hidden variables, no bait-and-switch. What you see is what you get.</p></div>
-          <div class="value-card"><div class="value-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M12 4v16M6 8h12M6 8 3.5 14h5L6 8Zm12 0-2.5 6h5L18 8Z"/><path d="M8 20.5h8"/></svg></div><div class="value-title">Equal Access</div><p class="value-desc">A third of American credit profiles already carry authorized user tradelines — but that access has historically been limited to people with the right family connections. We ended that exclusivity.</p></div>
-          <div class="value-card"><div class="value-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6l-7-3Z"/></svg></div><div class="value-title">Accountability</div><p class="value-desc">We guarantee every tradeline we sell will post. When something falls short of our promise — which is rare — we make it right. No fight required.</p></div>
-        </div>
-      </div>
-    </section>
-    <section class="section dark-section">
-      <div class="section-inner">
-        <div style="text-align:center;margin-bottom:56px"><span class="section-tag">Our Story</span><h2 class="section-title" style="color:var(--white)">How we got here</h2></div>
-        <div class="timeline">
-          <div class="timeline-item"><div class="timeline-dot">18</div><div class="timeline-content"><div class="timeline-year">2018</div><div class="timeline-title">Founded</div><p class="timeline-desc">Tradelines Network launches in Los Angeles with a simple mission: build the most transparent tradeline marketplace in the country.</p></div></div>
-          <div class="timeline-item"><div class="timeline-dot">19</div><div class="timeline-content"><div class="timeline-year">2019</div><div class="timeline-title">Broker Program Launched</div><p class="timeline-desc">We open our wholesale program to credit consultants and repair companies, giving professionals access to our inventory at discounted rates.</p></div></div>
-          <div class="timeline-item"><div class="timeline-dot">21</div><div class="timeline-content"><div class="timeline-year">2021</div><div class="timeline-title">200+ Tradelines Inventory</div><p class="timeline-desc">Our card holder network grows to support over 200 simultaneous live tradeline listings — the largest verified inventory in the industry.</p></div></div>
-          <div class="timeline-item"><div class="timeline-dot">23</div><div class="timeline-content"><div class="timeline-year">2023</div><div class="timeline-title">Fully Automated Platform</div><p class="timeline-desc">We launch our fully automated checkout system — making Tradelines Network the first tradeline marketplace where buyers can go from browsing to confirmed order entirely online.</p></div></div>
-          <div class="timeline-item"><div class="timeline-dot">26</div><div class="timeline-content"><div class="timeline-year">2026</div><div class="timeline-title">Today</div><p class="timeline-desc">500+ active broker partners, 99.4% post rate, and thousands of satisfied customers — with a commitment to getting better every month.</p></div></div>
-        </div>
-      </div>
-    </section>
-    ${FOOTER}`,
-
-  contact: `
-    ${HEADER}
+</div>
     <section class="page-hero">
       <img class="page-hero-bg" src="assets/images/cart-checkout.jpg" alt="" aria-hidden="true">
       <div class="page-hero-overlay"></div>
@@ -373,14 +278,14 @@ const PAGES = {
             <p>Our team of credit specialists is available Monday–Friday and Saturday mornings to answer any question — whether you're a first-time buyer or a high-volume broker.</p>
             <div class="contact-channels">
               <div class="contact-channel">
-                <div class="contact-channel-icon cc-phone"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M6.5 3.8h3l1.5 4-2 1.4a12.5 12.5 0 0 0 5.8 5.8l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.5 6a2 2 0 0 1 2-2.2Z"/></svg></div>
+                <div class="contact-channel-icon cc-phone"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M6.5 3.8h3l1.5 4-2 1.4a12.5 12.5 0 0 0 5.8 5.8l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.5 6a2 2 0 0 1 2-2.2Z"></path></svg></div>
                 <div>
                   <div class="contact-channel-title">Phone</div>
                   <div class="contact-channel-hours">Mon–Fri: 7AM–6PM PST · Sat: 8AM–5PM PST</div>
                 </div>
               </div>
               <div class="contact-channel">
-                <div class="contact-channel-icon cc-email"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="2.8" y="5" width="18.4" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></div>
+                <div class="contact-channel-icon cc-email"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="2.8" y="5" width="18.4" height="14" rx="2.5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg></div>
                 <div>
                   <div class="contact-channel-title">Email</div>
                   <div class="contact-channel-info"><strong>marketplacetradeline@gmail.com</strong></div>
@@ -388,7 +293,7 @@ const PAGES = {
                 </div>
               </div>
               <div class="contact-channel">
-                <div class="contact-channel-icon" style="background:rgba(37,211,102,0.12)"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M20.5 12.2c0 4-3.8 7.2-8.5 7.2a10 10 0 0 1-2.9-.4L4 20.6l1.4-3.6A6.9 6.9 0 0 1 3.5 12.2C3.5 8.2 7.3 5 12 5s8.5 3.2 8.5 7.2Z"/></svg></div>
+                <div class="contact-channel-icon" style="background:rgba(37,211,102,0.12)"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M20.5 12.2c0 4-3.8 7.2-8.5 7.2a10 10 0 0 1-2.9-.4L4 20.6l1.4-3.6A6.9 6.9 0 0 1 3.5 12.2C3.5 8.2 7.3 5 12 5s8.5 3.2 8.5 7.2Z"></path></svg></div>
                 <div>
                   <div class="contact-channel-title">WhatsApp</div>
                   <div class="contact-channel-info"><a href="https://Wa.me/12625837916" target="_blank" rel="noopener" style="color:var(--sky);text-decoration:none"><strong>Message us on WhatsApp</strong></a></div>
@@ -396,7 +301,7 @@ const PAGES = {
                 </div>
               </div>
               <div class="contact-channel">
-                <div class="contact-channel-icon" style="background:rgba(34,158,217,0.12)"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M21 4 3.5 11.5l6.2 2.3L12 20l3-6.8Z"/></svg></div>
+                <div class="contact-channel-icon" style="background:rgba(34,158,217,0.12)"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M21 4 3.5 11.5l6.2 2.3L12 20l3-6.8Z"></path></svg></div>
                 <div>
                   <div class="contact-channel-title">Telegram</div>
                   <div class="contact-channel-info"><a href="https://t.me/TradeIQ_Plug1" target="_blank" rel="noopener" style="color:var(--sky);text-decoration:none"><strong>@TradeIQ_Plug1</strong></a></div>
@@ -405,7 +310,7 @@ const PAGES = {
               </div>
             </div>
             <div style="margin-top:28px;padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
-              <div style="font-size:13px;font-weight:700;margin-bottom:8px"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Mailing Address</div>
+              <div style="font-size:13px;font-weight:700;margin-bottom:8px"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.6"></circle></svg> Mailing Address</div>
               <div style="font-size:14px;color:var(--ink-light);line-height:1.7">Tradelines Network LLC<br>1800 Vine St, Suite 220<br>Los Angeles, CA 90028</div>
             </div>
           </div>
@@ -432,7 +337,7 @@ const PAGES = {
               <button class="submit-btn" onclick="submitContact()">Send Message</button>
             </div>
             <div id="contactSuccess" style="display:none;text-align:center;padding:40px 20px">
-              <div style="font-size:52px;margin-bottom:16px"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.2 11 14.7l4.6-4.9"/></svg></div>
+              <div style="font-size:52px;margin-bottom:16px"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.2 11 14.7l4.6-4.9"></path></svg></div>
               <h3 style="font-size:20px;margin-bottom:10px">Message received!</h3>
               <p style="font-size:14px;color:var(--ink-light)">We'll get back to you within 1 business day at the email you provided.</p>
             </div>
@@ -440,136 +345,34 @@ const PAGES = {
         </div>
       </div>
     </section>
-    ${FOOTER}`,
+    
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color:var(--white)"><div class="logo-icon"><img src="assets/logo-mark.png" alt="" width="30" height="30"></div>Tradelines <span>Network</span></a>
+        <p>Tradelines Network is a fintech platform dedicated to equal credit access. Licensed · Compliant · Transparent.</p>
+        <div class="footer-contact">
+          <div><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.6"></circle></svg> <strong>1800 Vine St, Suite 220, Los Angeles, CA 90028</strong></div>
+          <div><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="2.8" y="5" width="18.4" height="14" rx="2.5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg> <strong>marketplacetradeline@gmail.com</strong></div>
+        </div>
+        <div class="footer-socials"></div>
+      </div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="marketplace.html">Buy Tradelines</a></li><li><a href="extension.html">Buy Extension</a></li><li><a href="sell.html">Sell Tradelines</a></li><li><a href="brokers.html">Broker Program</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="resources.html">What Are Tradelines?</a></li><li><a href="resources.html">Buyer's Guide</a></li><li><a href="resources.html">FAQs</a></li><li><a href="blog.html">Knowledge Center</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html#privacy">Privacy Policy</a></li><li><a href="legal.html#terms">Terms &amp; Conditions</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div>©2026 Tradelines Network LLC. All Rights Reserved. We do not sell tradelines in Georgia.</div>
+      <div style="display:flex;gap:20px"><a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a><a href="legal.html#fraud">Fraud</a></div>
+    </div>
+  </div>
+</footer>
+</div>
 
-  blog: `
-    ${HEADER}
-    <section class="page-hero">
-      <img class="page-hero-bg" src="assets/images/luxury-home.jpg" alt="" aria-hidden="true">
-      <div class="page-hero-overlay"></div>
-<div class="page-hero-inner">
-        <div class="breadcrumb"><a href="index.html">Home</a><span>›</span>Knowledge Center</div>
-        <h2 class="as-h1">Knowledge Center</h2>
-        <p>Everything you need to understand credit building, tradelines, and making smarter financial decisions.</p>
-      </div>
-    </section>
-    <section class="section">
-      <div class="section-inner">
-        <div class="blog-grid">
-          <div class="blog-card"><div class="blog-thumb t1"><img src="assets/images/dashboard-growth.jpg" alt="Financial growth dashboard" loading="lazy"><div class="blog-read-time">8 min read</div></div><div class="blog-body"><span class="blog-cat">Buyer's Guide</span><div class="blog-title">How to Choose the Right Tradelines for Your Credit Goal</div><p class="blog-excerpt">Age vs. limit — which matters more? We break down every variable so you can pick with confidence and avoid overspending.</p><div class="blog-meta"><span>Jun 10, 2026</span><span><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M4.5 4.5h9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-9.5Z"/><path d="M19.5 4.5v13"/></svg> 8 min</span></div></div></div>
-          <div class="blog-card"><div class="blog-thumb t2"><img src="assets/images/cart-checkout.jpg" alt="Online shopping cart checkout" loading="lazy"><div class="blog-read-time">5 min read</div></div><div class="blog-body"><span class="blog-cat">Common Mistakes</span><div class="blog-title">5 Mistakes First-Time Tradelines Buyers Always Make</div><p class="blog-excerpt">Missing the purchase deadline. Ignoring the reporting window. Buying without a credit goal. These are the mistakes that waste money.</p><div class="blog-meta"><span>May 28, 2026</span><span><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M4.5 4.5h9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-9.5Z"/><path d="M19.5 4.5v13"/></svg> 5 min</span></div></div></div>
-          <div class="blog-card"><div class="blog-thumb t3"><img src="assets/images/cart-analytics.jpg" alt="Shopping analytics and growth charts" loading="lazy"><div class="blog-read-time">7 min read</div></div><div class="blog-body"><span class="blog-cat">Strategy</span><div class="blog-title">Credit Repair vs. Tradelines: What Actually Works?</div><p class="blog-excerpt">Two very different tools for two very different credit problems. Understand which is right for your situation before spending a dollar.</p><div class="blog-meta"><span>May 14, 2026</span><span><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M4.5 4.5h9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-9.5Z"/><path d="M19.5 4.5v13"/></svg> 7 min</span></div></div></div>
-          <div class="blog-card"><div class="blog-thumb t4"><img src="assets/images/luxury-home.jpg" alt="Modern home financed with strong credit" loading="lazy"><div class="blog-read-time">10 min read</div></div><div class="blog-body"><span class="blog-cat">Real Estate</span><div class="blog-title">How to Use Tradelines to Qualify for a Mortgage</div><p class="blog-excerpt">Most first-time buyers don't know that lenders evaluate more than your score. Here's how to build the exact profile mortgage underwriters want to see.</p><div class="blog-meta"><span>Apr 30, 2026</span><span><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M4.5 4.5h9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-9.5Z"/><path d="M19.5 4.5v13"/></svg> 10 min</span></div></div></div>
-          <div class="blog-card"><div class="blog-thumb t5"><img src="assets/images/trading-on-the-go.jpg" alt="Managing finances on the go" loading="lazy"><div class="blog-read-time">6 min read</div></div><div class="blog-body"><span class="blog-cat">Auto Loans</span><div class="blog-title">How Much Could Better Credit Save You on a Car Loan?</div><p class="blog-excerpt">A 60-point credit score jump can mean the difference between 4% and 14% APR. On a $30,000 car, that's thousands in interest over the loan term.</p><div class="blog-meta"><span>Apr 12, 2026</span><span><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M4.5 4.5h9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-9.5Z"/><path d="M19.5 4.5v13"/></svg> 6 min</span></div></div></div>
-          <div class="blog-card"><div class="blog-thumb t6"><img src="assets/images/dashboard-growth.jpg" alt="Business credit growth dashboard" loading="lazy"><div class="blog-read-time">9 min read</div></div><div class="blog-body"><span class="blog-cat">Business Credit</span><div class="blog-title">Why Lenders Check Your Personal Credit for Business Loans</div><p class="blog-excerpt">SBA loans, business lines of credit, and merchant cash advances all look at your personal FICO score. Here's how to prepare your personal profile for business funding.</p><div class="blog-meta"><span>Mar 25, 2026</span><span><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M4.5 4.5h9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-9.5Z"/><path d="M19.5 4.5v13"/></svg> 9 min</span></div></div></div>
-        </div>
-      </div>
-    </section>
-    ${FOOTER}`,
-
-  sell: `
-    ${HEADER}
-    <section class="page-hero" style="padding-bottom:72px">
-      <img class="page-hero-bg" src="assets/images/trading-on-the-go.jpg" alt="" aria-hidden="true">
-      <div class="page-hero-overlay"></div>
-<div class="page-hero-inner">
-        <div class="breadcrumb"><a href="index.html">Home</a><span>›</span>Sell Tradelines</div>
-        <div class="sell-hero-inner">
-          <div>
-            <span style="display:inline-flex;align-items:center;gap:8px;background:rgba(240,165,0,0.15);border:1px solid rgba(240,165,0,0.3);color:var(--gold);font-size:12px;font-weight:700;padding:6px 14px;border-radius:50px;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:20px"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg> Credit Partners Program</span>
-            <h2 class="as-h1" style="margin-bottom:20px">Earn passive income from credit cards you already have</h2>
-            <p style="color:rgba(255,255,255,0.6);font-size:17px;line-height:1.75;margin-bottom:32px">If you have aged credit cards with excellent payment history, you can earn $100–$300 per card per month by renting authorized user spots to our verified buyers. You never give us your card — we just add names to your account.</p>
-            <a href="#sell-apply" style="display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--ink);font-weight:700;font-size:15px;padding:14px 28px;border-radius:10px;font-family:'Playfair Display', serif">Apply to Become a Credit Partner</a>
-          </div>
-          <div class="earn-calculator">
-            <div class="earn-calc-title"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v10M14.6 9.4a2.8 2.8 0 0 0-2.6-1.4c-1.6 0-2.6.9-2.6 2.1 0 3 5.4 1.6 5.4 4.4 0 1.3-1.1 2.2-2.8 2.2a3 3 0 0 1-2.8-1.6"/></svg> Monthly Earnings Estimate</div>
-            <div class="earn-row"><div class="earn-row-label">1 card, 10-year, $20K limit</div><div class="earn-row-value">~$180/mo</div></div>
-            <div class="earn-row"><div class="earn-row-label">2 cards, mixed ages</div><div class="earn-row-value">~$320/mo</div></div>
-            <div class="earn-row"><div class="earn-row-label">3 cards, 15+ year avg</div><div class="earn-row-value">~$540/mo</div></div>
-            <div class="earn-row"><div class="earn-row-label">5 cards, premium limits</div><div class="earn-row-value">~$950/mo</div></div>
-            <div class="earn-row"><div class="earn-row-label">Estimated annual income (3 cards)</div><div class="earn-row-value highlight">$6,480+/yr</div></div>
-            <p style="font-size:11px;color:rgba(255,255,255,0.35);margin-top:16px">* Estimates. Actual earnings depend on card age, limit, and demand. You set availability.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="section surface-section">
-      <div class="section-inner">
-        <div style="text-align:center;margin-bottom:48px"><span class="section-tag">How It Works</span><h2 class="section-title">Simple. Passive. Profitable.</h2></div>
-        <div style="display:grid;grid-template-columns:0.9fr 1.3fr;gap:40px;align-items:center;margin-bottom:48px" class="sell-visual-grid">
-          <div style="border-radius:18px;overflow:hidden;min-height:260px;position:relative">
-            <img src="assets/images/cart-checkout.jpg" alt="Listing and selling your tradeline online" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0" loading="lazy">
-          </div>
-          <div>
-            <p style="color:var(--ink-light);font-size:15px;line-height:1.75">Listing your card takes minutes, and everything from approval to payout happens online. No paperwork, no in-person meetings — just a few simple steps between you and your first payout.</p>
-          </div>
-        </div>
-        <div class="sell-steps-grid">
-          <div class="sell-step"><div class="sell-step-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="5.5" y="4" width="13" height="17" rx="2.2"/><path d="M9 4.2h6v2.4H9z"/><path d="M9 11h6M9 15h4"/></svg></div><div class="sell-step-title">Apply Online</div><p class="sell-step-desc">Submit your card details and contact info. We verify your cards meet our quality standards — perfect payment history, no derogatory marks.</p></div>
-          <div class="sell-step"><div class="sell-step-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.2 11 14.7l4.6-4.9"/></svg></div><div class="sell-step-title">Get Approved</div><p class="sell-step-desc">We review your application within 48 hours and list your cards on the Tradelines Network marketplace with the appropriate pricing.</p></div>
-          <div class="sell-step"><div class="sell-step-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg></div><div class="sell-step-title">We Add the AU</div><p class="sell-step-desc">When a buyer purchases a slot, we'll contact you to add the Authorized User's name to your card. The process takes about 5 minutes online or by phone with your card issuer.</p></div>
-          <div class="sell-step"><div class="sell-step-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v10M14.6 9.4a2.8 2.8 0 0 0-2.6-1.4c-1.6 0-2.6.9-2.6 2.1 0 3 5.4 1.6 5.4 4.4 0 1.3-1.1 2.2-2.8 2.2a3 3 0 0 1-2.8-1.6"/></svg></div><div class="sell-step-title">Get Paid</div><p class="sell-step-desc">You receive your payment once the AU is confirmed as added. After the reporting period ends, you remove the AU — simple as that.</p></div>
-        </div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="section-inner">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start">
-          <div>
-            <span class="section-tag">Card Requirements</span>
-            <h2 class="section-title">What makes a qualifying card?</h2>
-            <p class="section-sub" style="margin-bottom:32px">Not all cards qualify. Here's what we look for.</p>
-            <div class="requirements-grid">
-              <div class="req-card"><div class="req-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 10h17M8 3.2v3.6M16 3.2v3.6"/></svg></div><div class="req-title">Age: 2+ Years</div><p class="req-desc">Cards must be at least 2 years old. The older the better — older cards earn more per slot.</p></div>
-              <div class="req-card"><div class="req-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="m12 4 1.7 4.8L18.5 10l-4.8 1.7L12 16.5l-1.7-4.8L5.5 10l4.8-1.2Z"/><path d="M18.5 16.5 19.5 19l2.5 1-2.5 1-1 2.5"/></svg></div><div class="req-title">Perfect Payment History</div><p class="req-desc">Zero late payments. Ever. Buyers are counting on the history being clean.</p></div>
-              <div class="req-card"><div class="req-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg></div><div class="req-title">Low Utilization</div><p class="req-desc">The card should have low balance relative to its limit — ideally under 15%.</p></div>
-              <div class="req-card"><div class="req-icon"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="M3.5 9.5 12 4.5l8.5 5"/><path d="M5.5 9.5v9M9.5 9.5v9M14.5 9.5v9M18.5 9.5v9"/><path d="M3 20.5h18"/></svg></div><div class="req-title">Major Bank Only</div><p class="req-desc">Chase, Discover, Barclays, Bank of America, Elan, Capital One, and other major issuers only.</p></div>
-            </div>
-          </div>
-          <div id="sell-apply" class="sell-form-card">
-            <div class="sell-form-title">Apply as a Credit Partner</div>
-            <div class="sell-form-sub">Tell us about your cards and we'll get back to you within 48 hours.</div>
-            <div id="sellFormContent">
-              <div class="form-row"><label class="form-label">Full Name *</label><input class="form-input" type="text" id="sfName" placeholder="Your name"></div>
-              <div class="form-row"><label class="form-label">Email *</label><input class="form-input" type="email" id="sfEmail" placeholder="your@email.com"></div>
-              <div class="form-row"><label class="form-label">Phone *</label><input class="form-input" type="tel" id="sfPhone" placeholder="(555) 000-0000"></div>
-              <div class="form-row"><label class="form-label">How many qualifying cards do you have?</label>
-                <select class="form-select" id="sfCards">
-                  <option>1 card</option><option>2–3 cards</option><option>4–6 cards</option><option>7+ cards</option>
-                </select>
-              </div>
-              <div class="form-row"><label class="form-label">Oldest card age (approx)</label>
-                <select class="form-select" id="sfAge">
-                  <option>2–4 years</option><option>5–9 years</option><option>10–14 years</option><option>15–20 years</option><option>20+ years</option>
-                </select>
-              </div>
-              <div class="form-row"><label class="form-label">Any late payments in the last 24 months?</label>
-                <select class="form-select" id="sfLate">
-                  <option value="no">No — perfect payment history</option><option value="yes">Yes</option>
-                </select>
-              </div>
-              <button class="submit-btn" onclick="submitSell()" style="background:var(--sky);color:var(--white);border:none;padding:14px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;font-family:'Playfair Display', serif;width:100%;transition:all 0.15s">Submit Application</button>
-            </div>
-            <div id="sellSuccess" style="display:none;text-align:center;padding:40px 0">
-              <div style="font-size:52px;margin-bottom:16px"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><path d="m4 20 5-13 8 8Z"/><path d="M16 4.5v2M19 7h2M18.4 3.6l1.4 1.4"/></svg></div>
-              <h3 style="font-size:20px;margin-bottom:10px">Application submitted!</h3>
-              <p style="font-size:14px;color:var(--ink-light)">We'll review your cards and contact you within 48 hours with next steps and your estimated monthly earnings.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    ${FOOTER}`
-};
-
-// Render the right page
-const content = PAGES[page] || PAGES['about'];
-document.getElementById('pageContent').innerHTML = content;
-
-// Functions
+<script>
 function openMenu(){document.getElementById('mobileNav').classList.add('open');document.body.style.overflow='hidden'}
 function closeMenu(){document.getElementById('mobileNav').classList.remove('open');document.body.style.overflow=''}
-
 function submitContact(){
   const n=document.getElementById('cfName')?.value.trim();
   const e=document.getElementById('cfEmail')?.value.trim();
@@ -579,25 +382,21 @@ function submitContact(){
   document.getElementById('contactFormContent').style.display='none';
   document.getElementById('contactSuccess').style.display='block';
 }
-
 function submitSell(){
   const n=document.getElementById('sfName')?.value.trim();
   const e=document.getElementById('sfEmail')?.value.trim();
   const p=document.getElementById('sfPhone')?.value.trim();
   const l=document.getElementById('sfLate')?.value;
   if(!n||!e||!p){alert('Please fill in all required fields.');return;}
-  if(l==='yes'){alert('Unfortunately, cards with late payments in the last 24 months do not qualify for our program. We require perfect payment history to guarantee our buyers a clean tradeline.');return;}
+  if(l==='yes'){alert('Cards with late payments in the last 24 months do not meet the current cardholder requirements.');return;}
   document.getElementById('sellFormContent').style.display='none';
   document.getElementById('sellSuccess').style.display='block';
 }
-
-const cart=JSON.parse(localStorage.getItem('tlmCart')||'[]');
-const cc=document.getElementById('cartCount');
-if(cc) cc.textContent=cart.length;
-
-// Update title
-const titles={about:'About Us | Tradelines Network',contact:'Contact | Tradelines Network',blog:'Knowledge Center | Tradelines Network',sell:'Sell Tradelines | Tradelines Network'};
-document.title=titles[page]||'Tradelines Network';
+try {
+  const cart=JSON.parse(localStorage.getItem('tlmCart')||'[]');
+  const cc=document.getElementById('cartCount');
+  if(cc) cc.textContent=cart.length;
+} catch (_) {}
 </script>
 
 <!-- FLOATING SUPPORT WIDGET -->

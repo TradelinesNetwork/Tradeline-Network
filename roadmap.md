@@ -1,4 +1,6 @@
 # Premium visual refinement
+- [ ] Complete search optimization: crawlable static content, unique metadata, useful keyword-cluster guides, trustworthy claims, and public/private indexing rules; preserve robots.txt and sitemap.xml.
+- [ ] Verify SEO structure, internal links, public layouts, and existing regression tests; publish before live search tags change.
 - [ ] Refine account dashboard with minimal glass surfaces and real-order charts; verify desktop/mobile controls.
 - [x] Apply and verify a readable navy-and-gold glass interface on dashboard and key panels.
 - [x] Add and verify an interactive branded 3D homepage and restrained depth across public pages without changing purchasing.

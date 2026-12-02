@@ -90,22 +90,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
       { name: "theme-color", content: "#0b2a5b" },
-      { title: "Tradelines Marketplace | Authorized User Tradelines" },
+      { title: "Tradelines Network | Authorized User Tradelines" },
       {
         name: "description",
         content:
-          "The smartest marketplace for authorized user tradelines. Guaranteed to post. Build credit and shop online in minutes.",
+          "Explore authorized user tradelines by bank, account age, credit limit and price. Review reporting dates and buy online. Results vary by credit profile.",
       },
-      { property: "og:title", content: "Tradelines Marketplace | Authorized User Tradelines" },
+      { property: "og:title", content: "Tradelines Network | Authorized User Tradelines" },
       {
         property: "og:description",
         content:
-          "The smartest marketplace for authorized user tradelines. Guaranteed to post. Build credit and shop online in minutes.",
+          "Explore authorized user tradelines by bank, account age, credit limit and price. Review reporting dates and buy online. Results vary by credit profile.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Tradelines Network" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Tradelines Marketplace | Authorized User Tradelines" },
-      { name: "twitter:description", content: "The smartest marketplace for authorized user tradelines. Guaranteed to post. Build credit and shop online in minutes." },
+      { name: "twitter:title", content: "Tradelines Network | Authorized User Tradelines" },
+      { name: "twitter:description", content: "Explore authorized user tradelines by bank, account age, credit limit and price. Review reporting dates and buy online. Results vary by credit profile." },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

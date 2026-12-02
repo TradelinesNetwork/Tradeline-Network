@@ -3,12 +3,16 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Tradelines Network | Authorized User Tradelines" },
-      { name: "description", content: "Browse authorized user tradelines by bank, credit limit and account age with Tradelines Network." },
-      { property: "og:title", content: "Tradelines Network | Authorized User Tradelines" },
-      { property: "og:description", content: "Explore the Tradelines Network marketplace and manage your authorized user tradeline orders." },
+      { title: "Buy Authorized User Tradelines Online | Tradelines Network" },
+      { name: "description", content: "Explore authorized user tradelines by bank, account age, credit limit and price. Review reporting dates and buy online. Results vary by credit profile." },
+      { property: "og:title", content: "Buy Authorized User Tradelines Online | Tradelines Network" },
+      { property: "og:description", content: "Explore authorized user tradelines by bank, account age, credit limit and price. Review reporting dates and buy online. Results vary by credit profile." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://www.tradelinesnetwork.trade/" },
       { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://www.tradelinesnetwork.trade/" },
     ],
   }),
   component: Index,

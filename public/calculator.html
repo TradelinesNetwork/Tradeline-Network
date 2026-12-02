@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2">
 <link rel="manifest" href="assets/site.webmanifest?v=2">
 <meta name="theme-color" content="#0b2a5b">
-<meta name="description" content="Free tradeline calculator: estimate how a tradeline could change your credit utilization ratio and average age of accounts. Estimates only.">
-<title>Tradeline Calculator – Estimate Credit Utilization & Age | Tradelines Network</title>
+<meta name="description" content="Estimate credit utilization and average account age with our free tradeline calculator. Educational estimates only; no credit score outcome is guaranteed.">
+<title>Tradeline Calculator | Tradelines Network</title>
 
 
 <style>
@@ -179,6 +179,12 @@ footer{background:#080A14;color:rgba(255,255,255,0.6);padding:70px 24px 32px}
 <meta property="og:url" content="https://www.tradelinesnetwork.trade/calculator.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tradelinesnetwork.trade/"}, {"@type": "ListItem", "position": 2, "name": "Tradeline Calculator", "item": "https://www.tradelinesnetwork.trade/calculator.html"}]}</script>
+<meta property="og:title" content="Tradeline Calculator | Tradelines Network">
+<meta property="og:description" content="Estimate credit utilization and average account age with our free tradeline calculator. Educational estimates only; no credit score outcome is guaranteed.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tradeline Calculator | Tradelines Network">
+<meta name="twitter:description" content="Estimate credit utilization and average account age with our free tradeline calculator. Educational estimates only; no credit score outcome is guaranteed.">
 </head>
 <body>
 <div class="topbar"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1em;height:1em;display:inline-block;vertical-align:-0.125em"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg> Secure crypto checkout · Authorized user tradelines from top U.S. banks · <a href="marketplace.html">Browse tradelines</a></div>
@@ -357,7 +363,7 @@ footer{background:#080A14;color:rgba(255,255,255,0.6);padding:70px 24px 32px}
       </div>
 
       <div class="results-cta">
-        <div class="results-cta-text" id="ctaText">Run the calculation above to see your personalized tradeline recommendations.</div>
+        <div class="results-cta-text" id="ctaText">Run the calculation for an educational estimate, then compare listings without relying on a promised score outcome.</div>
         <a href="marketplace.html" class="results-cta-btn" id="ctaBtn">Browse Tradelines That Match</a>
       </div>
     </div>
@@ -465,9 +471,8 @@ function runCalculation(){
   delta=Math.min(delta, Math.floor(headroom*0.45));
   delta=Math.max(delta, 0);
 
-  // Jitter for realism
-  const jitter=Math.floor(Math.random()*10)-5;
-  delta=Math.max(0, delta+jitter);
+  // Keep educational estimates deterministic; never add random score movement.
+  delta=Math.max(0, delta);
 
   const after=Math.min(850, s+delta);
 
@@ -511,11 +516,11 @@ function runCalculation(){
 
   // CTA text based on goal & after score
   const goalTexts={
-    mortgage:`Mortgage lenders typically look for 620+. ${after>=680?'At '+after+', you\'re in solid range.':'You\'re approaching qualification territory.'}`,
-    auto:`Auto lenders offer best rates at 720+. ${after>=720?'At '+after+', you qualify for top tier rates.':'Adding these tradelines moves you closer to prime rates.'}`,
-    card:`Premium cards typically require 700+. ${after>=700?'At '+after+', you should qualify for most premium rewards cards.':'A few more points and premium cards become accessible.'}`,
-    score:`${delta} estimated points is a meaningful improvement toward your general credit goals.`,
-    business:`Business lenders look for 680+ personal credit. ${after>=680?'You\'re in a strong position for business funding.':'These tradelines move you toward business funding eligibility.'}`
+    mortgage:'This estimate does not predict mortgage approval. Ask the lender which score models and authorized user accounts it considers.',
+    auto:'This estimate does not predict an auto loan rate or approval. Compare complete offers from lenders.',
+    card:'This estimate does not predict card approval. Issuers may also consider income, debts and recent applications.',
+    score:'This educational estimate is not a promised score change. Review your reports and use consistent credit habits.',
+    business:'This estimate does not predict business funding. Lenders may review business finances, income and personal credit.'
   };
   document.getElementById('ctaText').textContent=goalTexts[goal]||goalTexts.score;
 }

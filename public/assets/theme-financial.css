@@ -1343,3 +1343,28 @@ html body .dash-nav-item:hover:not(.active) { background: oklch(1 0 0 / .52) !im
 html body .dash-panel-title:not(#tf):not(#tf), html body .dash-panel-sub:not(#tf) { border: 0 !important; background: transparent !important; box-shadow: none !important; }
 html body .dash-main a[href*="marketplace"]:not(#tf):not(#tf), html body .dash-main button:not(#tf):not(#tf) { color: var(--tf-on-dark) !important; }
 html body .dash-main .edit-btn:not(#tf):not(#tf) { color: var(--tf-deep) !important; }
+
+/* ---------- Search-readable educational content ---------- */
+html body .res-tabs { overflow-x: auto; scrollbar-width: thin; }
+html body .prose a, html body .guarantee-desc a { color: var(--tf-emerald); text-decoration: underline; text-underline-offset: 3px; }
+html body .table-responsive { width: 100%; overflow-x: auto; margin: 24px 0 32px; }
+html body .seo-guide-table { width: 100%; min-width: 680px; border-collapse: collapse; background: var(--tf-surface); }
+html body .seo-guide-table th { background: var(--tf-deep); color: var(--tf-surface); text-align: left; padding: 14px 16px; font-size: 13px; }
+html body .seo-guide-table td { padding: 15px 16px; border-bottom: 1px solid var(--tf-line); color: var(--tf-muted); font-size: 14px; vertical-align: top; }
+html body .seo-guide-table td:first-child { color: var(--tf-deep); font-weight: 700; }
+html body .seo-text-link { display: inline-block; font-weight: 700; margin-top: 12px; }
+html body .seo-glossary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 26px 0 32px; }
+html body .seo-glossary > div { padding: 20px; background: var(--tf-surface); border-left: 4px solid var(--tf-gold); }
+html body .seo-glossary dt { color: var(--tf-deep); font-weight: 700; margin-bottom: 7px; }
+html body .seo-glossary dd { color: var(--tf-muted); font-size: 14px; line-height: 1.7; }
+html body .mk-seo-guide { max-width: 1140px; margin: 0 auto 70px; padding: 36px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; background: var(--tf-cream); border-left: 6px solid var(--tf-gold); }
+html body .mk-seo-guide h2 { color: var(--tf-deep); font-size: 28px; margin: 8px 0 18px; }
+html body .mk-seo-guide h3 { color: var(--tf-deep); font-size: 19px; margin-bottom: 12px; }
+html body .mk-seo-guide p { color: var(--tf-muted); font-size: 14px; line-height: 1.75; margin-bottom: 14px; }
+html body .mk-guide-links { display: grid; gap: 10px; margin-top: 20px; }
+html body .mk-guide-links a { color: var(--tf-emerald); font-weight: 700; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+html body .blog-card h3.blog-title { margin: 0 0 10px; }
+@media (max-width: 760px) {
+  html body .seo-glossary, html body .mk-seo-guide { grid-template-columns: 1fr; }
+  html body .mk-seo-guide { margin: 0 16px 50px; padding: 26px 22px; gap: 20px; }
+}
