@@ -707,7 +707,7 @@
 </style>
 <link rel="stylesheet" href="assets/enhance.css?v=4">
 <link rel="stylesheet" href="assets/tls-theme.css?v=4">
-<link rel="stylesheet" href="assets/theme-financial.css?v=30">
+<link rel="stylesheet" href="assets/theme-financial.css?v=31">
 <script defer src="https://shown.io/metrics/eK3DDly63n" type="text/javascript"></script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -773,9 +773,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="resources.html#what-is">What Are Tradelines?</a>
           <a href="resources.html#guide">Buyer's Guide</a>
           <a href="calculator.html">Tradelines Calculator</a>
+          <a href="#creditLab">Credit Utilization Lab</a>
           <a href="resources.html#how-to-order">How to Place an Order</a>
           <a href="resources.html#faq">FAQs</a>
-          <a href="resources.html#guarantees">Our Guarantees</a>
+          <a href="resources.html#guarantees">Policies &amp; Support</a>
           <a href="resources.html#non-posting">Report Non-Posting</a>
           <a href="blog.html">Knowledge Center</a>
         </div>
@@ -803,6 +804,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="brokers.html">Brokers</a>
   <a href="blog.html">Knowledge Center</a>
   <a href="calculator.html">Calculator</a>
+  <a href="#creditLab" onclick="closeMenu()">Credit Utilization Lab</a>
   <a href="resources.html#faq">FAQs</a>
   <a href="about.html">About</a>
   <a href="contact.html">Contact</a>
@@ -912,7 +914,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </figure>
         <figure class="carousel-slide">
           <img src="assets/images/cart-checkout.jpg" alt="Secure online tradeline checkout" loading="lazy">
-          <figcaption><strong>Online Checkout</strong><span>Reserve your tradeline and check out by card or crypto in minutes.</span></figcaption>
+          <figcaption><strong>Online Checkout</strong><span>Review your order and the available crypto payment options before confirming.</span></figcaption>
         </figure>
         <figure class="carousel-slide">
           <img src="assets/images/dashboard-growth.jpg" alt="Dashboard tracking tradeline orders" loading="lazy">
@@ -940,7 +942,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="section-header" style="text-align:center">
       <span class="section-tag">Simple Process</span>
       <h2 class="section-title">Up and running in four steps</h2>
-      <p class="section-sub" style="margin:0 auto">We've made the tradeline process faster and more transparent than anywhere else.</p>
+      <p class="section-sub" style="margin:0 auto">Know the listing, review your details, and follow your order through its reporting window.</p>
     </div>
     <div class="steps-grid">
       <div class="step-card">
@@ -963,6 +965,53 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="step-title">Track Reporting</div>
         <p class="step-desc">Review the reporting window shown on your listing and follow the order from your dashboard. Bureau reporting and score outcomes vary.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive credit lab adapted from the uploaded concept. -->
+<section class="section home-credit-lab" id="creditLab" aria-labelledby="creditLabHeading">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-tag">Credit Lab</span>
+      <h2 class="section-title" id="creditLabHeading">Understand your utilization</h2>
+      <p class="section-sub">Credit utilization compares revolving balances with credit limits. Explore the arithmetic before making a decision—not a prediction of your credit score.</p>
+    </div>
+    <div class="lab-layout">
+      <div class="lab-controls">
+        <p class="lab-example">Illustrative starting amounts</p>
+        <label for="labBalance"><span>Total balances</span><output id="labBalanceValue" for="labBalance">$6,000</output></label>
+        <input id="labBalance" type="range" min="0" max="20000" step="500" value="6000">
+        <label for="labLimit"><span>Current total credit limits</span><output id="labLimitValue" for="labLimit">$15,000</output></label>
+        <input id="labLimit" type="range" min="1000" max="50000" step="1000" value="15000">
+        <label for="labAdded"><span>Additional limit at zero balance</span><output id="labAddedValue" for="labAdded">$10,000</output></label>
+        <input id="labAdded" type="range" min="0" max="30000" step="1000" value="10000">
+      </div>
+      <div class="lab-results" aria-live="polite" aria-atomic="true">
+        <div class="lab-result"><span>Current utilization</span><strong id="labCurrent">40.0%</strong><meter id="labCurrentMeter" min="0" max="100" value="40" aria-label="Current utilization"></meter></div>
+        <div class="lab-result lab-result-added"><span>With additional limit</span><strong id="labProjected">24.0%</strong><meter id="labProjectedMeter" min="0" max="100" value="24" aria-label="Utilization with additional limit"></meter></div>
+        <p class="lab-note">Assumes the additional account reports with a zero balance and is counted by the scoring model. Actual balances, reporting and lender treatment may differ.</p>
+      </div>
+    </div>
+    <div class="lab-next"><p>Account age and payment history matter too.</p><a href="calculator.html" class="btn-primary">Explore Account Age</a><a href="resources.html#credit-scores" class="lab-link">Read the Credit Guide</a></div>
+  </div>
+</section>
+
+<section class="section home-readiness" aria-labelledby="buyerChecklistHeading">
+  <div class="section-inner readiness-layout">
+    <div>
+      <span class="section-tag">Before Your First Order</span>
+      <h2 class="section-title" id="buyerChecklistHeading">A clearer next step</h2>
+      <p class="section-sub">Review your existing credit file and the listing details before choosing an authorized-user account.</p>
+      <a href="resources.html#guide" class="lab-link">Full Buyer's Guide</a>
+    </div>
+    <div id="buyerChecklist" class="buyer-checklist">
+      <p id="buyerProgress" class="buyer-progress" role="status">0 of 4 reviewed</p>
+      <label><input type="checkbox"><span>Review my credit reports for balances and inaccurate information.</span></label>
+      <label><input type="checkbox"><span>Check freezes and fraud alerts that could affect reporting.</span></label>
+      <label><input type="checkbox"><span>Compare the bank, account age, limit, and exact listing price.</span></label>
+      <label><input type="checkbox"><span>Read the reporting window, risks, and purchase policies.</span></label>
+      <a class="btn-primary" href="marketplace.html">Browse Tradelines</a>
     </div>
   </div>
 </section>
@@ -1163,6 +1212,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="section home-straight-answers" aria-labelledby="straightAnswersHeading">
+  <div class="section-inner answers-layout">
+    <div><span class="section-tag">Straight Answers</span><h2 class="section-title" id="straightAnswersHeading">Know what you're buying</h2><p class="section-sub">Clear expectations, before you commit.</p><a href="resources.html#faq" class="lab-link">All Questions &amp; Answers</a></div>
+    <div class="home-answer-list">
+      <details><summary>What is an authorized-user tradeline?</summary><p>A tradeline is an account on a credit report. An authorized-user tradeline is another person's credit card account on which you are added as an authorized user, subject to issuer reporting.</p></details>
+      <details><summary>Will my credit score go up?</summary><p>No specific increase is guaranteed. Your existing file, the account and the scoring model all matter. An authorized-user account can have no effect or lower a score.</p></details>
+      <details><summary>What risks should I consider?</summary><p>Lenders and scoring models may discount purchased authorized-user accounts. Benefits may end when you are removed. Never misrepresent information on a credit application. Review <a href="legal.html">purchase terms and policies</a> before ordering.</p></details>
+      <details><summary>How do I follow my order?</summary><p>Use <a href="account.html">My Account</a> to review your orders and their listed reporting windows. If an account has not reported within its stated window, use the <a href="resources.html#non-posting">non-posting support process</a>.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- CTA Band -->
 <div class="cta-band">
   <div style="max-width:600px; margin:0 auto">
@@ -1255,6 +1316,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 <script src="assets/js/social-icons.js" defer></script>
 <script src="assets/js/site-assets.js?v=4" defer></script>
+<script type="module" src="assets/js/home-tools.js?v=1"></script>
 <script>
 (function () {
   var root = document.getElementById('showcase-carousel');

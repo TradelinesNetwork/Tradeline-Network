@@ -1,4 +1,5 @@
 # Premium visual refinement
+- [x] Incorporate the uploaded HTML's utilization lab, buyer readiness checklist, and expandable FAQs using existing branding; verify mobile and desktop interactions without changing prices or checkout.
 - [x] Complete search optimization: crawlable static content, unique metadata, useful keyword-cluster guides, trustworthy claims, and public/private indexing rules; preserve robots.txt and sitemap.xml.
 - [x] Verify SEO structure, internal links, public layouts, and existing regression tests; publish before live search tags change.
 - [ ] Refine account dashboard with minimal glass surfaces and real-order charts; verify desktop/mobile controls.

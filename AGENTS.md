@@ -16,3 +16,4 @@
 - Keep shared loading and keyboard navigation in the site asset helper, with visual states in the final theme stylesheet, so public and injected headers behave consistently.
 - Keep dashboard chart rendering in a browser-safe presentation module using only already-loaded orders; never invent credit scores or add a separate account fetch for visual summaries.
 - Keep the Three.js visual source in src/visuals and its browser-only bundle in public/assets/js; regenerate it with `bun build src/visuals/financial-scene.js --target browser --format iife --minify --outfile public/assets/js/financial-scene.js` after source edits. Initialize through the shared helper only on the static homepage, retaining the existing illustration as the no-WebGL fallback.
+- Keep educational utilization arithmetic in a browser-safe, tested module separate from checkout; it must never predict credit scores or change listing prices.

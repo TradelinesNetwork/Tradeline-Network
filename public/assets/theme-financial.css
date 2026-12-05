@@ -1368,3 +1368,49 @@ html body .blog-card h3.blog-title { margin: 0 0 10px; }
   html body .seo-glossary, html body .mk-seo-guide { grid-template-columns: 1fr; }
   html body .mk-seo-guide { margin: 0 16px 50px; padding: 26px 22px; gap: 20px; }
 }
+
+/* Uploaded concept features, expressed through the existing brand system. */
+html body.home-decorative #creditLab:not(#tf):not(#tf) { scroll-margin-top: 100px; background: var(--tf-deep) !important; }
+html body.home-decorative #creditLab h2 { color: var(--tf-on-dark) !important; }
+html body.home-decorative #creditLab .section-sub { color: var(--tf-on-dark-muted) !important; }
+.home-decorative .lab-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.home-decorative .lab-controls, .home-decorative .lab-results { min-width: 0; }
+#creditLab .lab-example { color: var(--tf-on-dark-muted) !important; font-size: 13px; margin-bottom: 22px; }
+#creditLab .lab-controls label { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; color: var(--tf-on-dark) !important; font-size: 15px; }
+#creditLab .lab-controls label > span { color: var(--tf-on-dark) !important; }
+.home-decorative .lab-controls output { color: var(--tf-gold); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.home-decorative .lab-controls input[type="range"] { width: 100%; height: 44px; margin: 8px 0 18px; accent-color: var(--tf-gold); cursor: pointer; }
+.home-decorative .lab-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 20px; }
+.home-decorative .lab-result { padding: 24px; border-radius: 8px; background: var(--tf-glass-strong); color: var(--tf-deep); backdrop-filter: blur(18px); }
+.home-decorative .lab-result-added { background: var(--tf-gold-surface); }
+.home-decorative .lab-result > span { display: block; font-size: 14px; min-height: 44px; }
+.home-decorative .lab-result strong { display: block; font-size: 40px; font-weight: 600; line-height: 1.2; margin: 12px 0; font-variant-numeric: tabular-nums; }
+.home-decorative .lab-result meter { width: 100%; height: 14px; accent-color: var(--tf-deep); }
+.home-decorative .lab-result meter::-webkit-meter-bar { background: var(--tf-line); border: 0; }
+.home-decorative .lab-result meter::-webkit-meter-optimum-value { background: var(--tf-deep); }
+#creditLab .lab-note { grid-column: 1 / -1; color: var(--tf-on-dark-muted) !important; background: transparent !important; font-size: 13px; line-height: 1.75; }
+.home-decorative .lab-next { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 28px; }
+#creditLab .lab-next p { color: var(--tf-on-dark-muted) !important; margin-right: auto; }
+html body.home-decorative #creditLab .lab-next .btn-primary:not(#tf):not(#tf) { background: var(--tf-gold) !important; color: var(--tf-deep) !important; border: 0 !important; }
+.home-decorative .lab-link { display: inline-block; padding: 12px 0; color: var(--tf-emerald); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+#creditLab .lab-next .lab-link { color: var(--tf-on-dark) !important; }
+.home-decorative .readiness-layout, .home-decorative .answers-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; }
+.home-decorative .readiness-layout .section-title, .home-decorative .answers-layout .section-title { max-width: 440px; }
+.home-decorative .buyer-progress { font-weight: 700; color: var(--tf-gold-ink); margin-bottom: 10px; }
+.home-decorative .buyer-checklist label { display: flex; align-items: flex-start; gap: 16px; padding: 18px 0; color: var(--tf-deep); cursor: pointer; }
+.home-decorative .buyer-checklist input { width: 22px; height: 22px; flex: 0 0 22px; margin-top: 2px; accent-color: var(--tf-deep); }
+.home-decorative .buyer-checklist .btn-primary { margin-top: 20px; }
+.home-decorative .home-answer-list details { border-bottom: 1px solid var(--tf-line); }
+.home-decorative .home-answer-list summary { padding: 22px 0; cursor: pointer; font-size: 17px; font-weight: 600; color: var(--tf-deep); }
+.home-decorative .home-answer-list p { color: var(--tf-muted); line-height: 1.8; padding: 0 0 22px; }
+.home-decorative .home-answer-list a { color: var(--tf-emerald); text-decoration: underline; text-underline-offset: 3px; }
+.home-decorative .home-answer-list summary:focus-visible { outline: 3px solid var(--tf-gold); outline-offset: 3px; }
+@media (max-width: 850px) {
+  .home-decorative .lab-layout, .home-decorative .readiness-layout, .home-decorative .answers-layout { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 480px) {
+  .home-decorative .lab-results { gap: 12px; }
+  .home-decorative .lab-result { padding: 18px 14px; }
+  .home-decorative .lab-result strong { font-size: 30px; }
+  .home-decorative .lab-controls label { font-size: 14px; }
+}
