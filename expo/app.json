@@ -32,7 +32,8 @@
       "expo-secure-store"
     ],
     "android": {
-      "package": "app.seamlesscheckoutexperien.brjb97"
+      "package": "app.seamlesscheckoutexperien.brjb97",
+      "versionCode": 2
     }
   }
 }
