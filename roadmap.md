@@ -18,3 +18,4 @@
 - [x] Verify illustration, navigation, and carousel at desktop and mobile sizes.
 - [x] Add and verify gently moving detail icons around the homepage illustration.
 - [x] Make detail icons smaller and more realistic, center the gold illustration, and verify desktop and mobile views.
+- [ ] Build iPhone and Android apps for Tradelines Networks; waiting on whether they share website accounts, listings, cart, checkout, and orders or stand alone.
