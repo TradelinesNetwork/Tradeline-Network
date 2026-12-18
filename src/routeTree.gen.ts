@@ -10,6 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApiPublicAppAccountRouteImport } from './routes/api/public/app-account'
+import { Route as ApiPublicAppInfoRouteImport } from './routes/api/public/app-info'
+import { Route as ApiPublicAppOrdersRouteImport } from './routes/api/public/app-orders'
 import { Route as ApiPublicOrderStatusRouteImport } from './routes/api/public/order-status'
 import { Route as ApiPublicOrdersRouteImport } from './routes/api/public/orders'
 import { Route as ApiPublicTradelinesRouteImport } from './routes/api/public/tradelines'
@@ -20,6 +23,21 @@ import { Route as ApiPublicWelcomeEmailRouteImport } from './routes/api/public/w
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicAppAccountRoute = ApiPublicAppAccountRouteImport.update({
+  id: '/api/public/app-account',
+  path: '/api/public/app-account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicAppInfoRoute = ApiPublicAppInfoRouteImport.update({
+  id: '/api/public/app-info',
+  path: '/api/public/app-info',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicAppOrdersRoute = ApiPublicAppOrdersRouteImport.update({
+  id: '/api/public/app-orders',
+  path: '/api/public/app-orders',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicOrderStatusRoute = ApiPublicOrderStatusRouteImport.update({
@@ -55,6 +73,9 @@ const ApiPublicWelcomeEmailRoute = ApiPublicWelcomeEmailRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/api/public/app-account': typeof ApiPublicAppAccountRoute
+  '/api/public/app-info': typeof ApiPublicAppInfoRoute
+  '/api/public/app-orders': typeof ApiPublicAppOrdersRoute
   '/api/public/order-status': typeof ApiPublicOrderStatusRoute
   '/api/public/orders': typeof ApiPublicOrdersRoute
   '/api/public/tradelines': typeof ApiPublicTradelinesRoute
@@ -64,6 +85,9 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/api/public/app-account': typeof ApiPublicAppAccountRoute
+  '/api/public/app-info': typeof ApiPublicAppInfoRoute
+  '/api/public/app-orders': typeof ApiPublicAppOrdersRoute
   '/api/public/order-status': typeof ApiPublicOrderStatusRoute
   '/api/public/orders': typeof ApiPublicOrdersRoute
   '/api/public/tradelines': typeof ApiPublicTradelinesRoute
@@ -74,6 +98,9 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/api/public/app-account': typeof ApiPublicAppAccountRoute
+  '/api/public/app-info': typeof ApiPublicAppInfoRoute
+  '/api/public/app-orders': typeof ApiPublicAppOrdersRoute
   '/api/public/order-status': typeof ApiPublicOrderStatusRoute
   '/api/public/orders': typeof ApiPublicOrdersRoute
   '/api/public/tradelines': typeof ApiPublicTradelinesRoute
@@ -85,6 +112,9 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/api/public/app-account'
+    | '/api/public/app-info'
+    | '/api/public/app-orders'
     | '/api/public/order-status'
     | '/api/public/orders'
     | '/api/public/tradelines'
@@ -94,6 +124,9 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/api/public/app-account'
+    | '/api/public/app-info'
+    | '/api/public/app-orders'
     | '/api/public/order-status'
     | '/api/public/orders'
     | '/api/public/tradelines'
@@ -103,6 +136,9 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/api/public/app-account'
+    | '/api/public/app-info'
+    | '/api/public/app-orders'
     | '/api/public/order-status'
     | '/api/public/orders'
     | '/api/public/tradelines'
@@ -113,6 +149,9 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApiPublicAppAccountRoute: typeof ApiPublicAppAccountRoute
+  ApiPublicAppInfoRoute: typeof ApiPublicAppInfoRoute
+  ApiPublicAppOrdersRoute: typeof ApiPublicAppOrdersRoute
   ApiPublicOrderStatusRoute: typeof ApiPublicOrderStatusRoute
   ApiPublicOrdersRoute: typeof ApiPublicOrdersRoute
   ApiPublicTradelinesRoute: typeof ApiPublicTradelinesRoute
@@ -128,6 +167,27 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/app-account': {
+      id: '/api/public/app-account'
+      path: '/api/public/app-account'
+      fullPath: '/api/public/app-account'
+      preLoaderRoute: typeof ApiPublicAppAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/app-info': {
+      id: '/api/public/app-info'
+      path: '/api/public/app-info'
+      fullPath: '/api/public/app-info'
+      preLoaderRoute: typeof ApiPublicAppInfoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/app-orders': {
+      id: '/api/public/app-orders'
+      path: '/api/public/app-orders'
+      fullPath: '/api/public/app-orders'
+      preLoaderRoute: typeof ApiPublicAppOrdersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/order-status': {
@@ -177,6 +237,9 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApiPublicAppAccountRoute: ApiPublicAppAccountRoute,
+  ApiPublicAppInfoRoute: ApiPublicAppInfoRoute,
+  ApiPublicAppOrdersRoute: ApiPublicAppOrdersRoute,
   ApiPublicOrderStatusRoute: ApiPublicOrderStatusRoute,
   ApiPublicOrdersRoute: ApiPublicOrdersRoute,
   ApiPublicTradelinesRoute: ApiPublicTradelinesRoute,
