@@ -18,4 +18,7 @@
 - [x] Verify illustration, navigation, and carousel at desktop and mobile sizes.
 - [x] Add and verify gently moving detail icons around the homepage illustration.
 - [x] Make detail icons smaller and more realistic, center the gold illustration, and verify desktop and mobile views.
-- [ ] Build iPhone and Android apps for Tradelines Networks; waiting on whether they share website accounts, listings, cart, checkout, and orders or stand alone.
+- [x] Phone app foundation: branded iPhone/Android app with tradeline browsing, listing detail and saved cart, fed by the website's shared inventory at exact prices.
+- [ ] Phone app: connect account verification so live listings load (waits for the app's account client, created at the start of the next request), then confirm browse → detail → cart in Quick view.
+- [ ] Phone app: sign-in and sign-up with website accounts, AU info, payment and confirmation, My orders, profile with account deletion, support links, privacy screen.
+- [ ] Decide what to do with the primary auto loan/mortgage packages (advertised as backdated and CPN-compatible); they are left out of the phone app.

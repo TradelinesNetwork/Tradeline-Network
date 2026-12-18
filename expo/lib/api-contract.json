@@ -1,0 +1,107 @@
+{
+  "apiVersion": 1,
+  "unknownEnumValue": "__unknown__",
+  "operations": [
+    {
+      "name": "listTradelines",
+      "method": "GET",
+      "path": "/api/public/tradelines",
+      "file": "src/routes/api/public/tradelines.ts",
+      "public": true,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "tradelines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "bank": {
+                  "type": "string"
+                },
+                "creditLimit": {
+                  "type": "number"
+                },
+                "accountAgeYears": {
+                  "type": "number"
+                },
+                "utilizationPercent": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "reportsTo": {
+                  "type": "string"
+                },
+                "purchaseBy": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "number"
+                },
+                "spotsAvailable": {
+                  "type": "number"
+                },
+                "note": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "bank",
+                "creditLimit",
+                "accountAgeYears",
+                "utilizationPercent",
+                "reportsTo",
+                "purchaseBy",
+                "price",
+                "spotsAvailable",
+                "note"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "tradelines"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "sources": {
+    "expo/lib/lovable-api-version.ts": "sha256:bbc28bb4d07a1e7199dd69f190bbfaac8cdd318c897aebaf1647153f5536ce16",
+    "src/data/tradelines.js": "sha256:20a3b7b3379b5d282547404660150f685481f8e95d8838b8cec951ea04c0741d",
+    "src/integrations/supabase/client.server.ts": "sha256:56ec7f9ac40ccdf96d8aba4f7fe33a586590ac63420b81e6cd5dc1e4777ee28e",
+    "src/lib/api-auth.server.ts": "sha256:d021271dc0a50f3a082f494753c2dd8256bb6a0cfd2b501dc6c5830a55d4ea14",
+    "src/lib/api-route.ts": "sha256:329612f84a59df70d8ffd91640bb35d99fb8adaab52d1a785ce5b2f804d4ad9c",
+    "src/lib/api-schemas/tradeline.ts": "sha256:b8d7b0a7f356a5e184fd41cf4cc3e856cf769d4e400b58d2bb3a67a70334e990",
+    "src/lib/chain-verify.server.ts": "sha256:3bbd057088856bb2edf23516928069be6a0e04da523fe7ddacf65d350bcf3afb",
+    "src/lib/email.server.ts": "sha256:45a2c8196c7738d585bea9ed7abbdb74b99de69a5860b35cf94dbd7e2ddc83e0",
+    "src/lib/order-client.server.ts": "sha256:f5cda65551fdaee3b7f0330c941a74341a8efaacbd7a66182e8685a214445976",
+    "src/lib/tradeline-listings.ts": "sha256:2add96bf04efee2fdca41e83893204c171c191bf756601f83e82aeb926450466",
+    "src/routes/api/public/order-status.ts": "sha256:94e288515942ef2b0fcd383bd228421593511343a9c978bcc54f9267d4c6f691",
+    "src/routes/api/public/orders.ts": "sha256:af07204109b423be328f6ecf6cfa7680556e4f20267521615113bfa8e048e24f",
+    "src/routes/api/public/tradelines.ts": "sha256:7a061aee3fd0db6ecb2edf1115e75345ddfb2b64128c4035ff03c2e99befcb5e",
+    "src/routes/api/public/verify-payment.ts": "sha256:12225b3115e419a5644f5b553c0989d4e76efe2bf9707da5914320970ef2208d",
+    "src/routes/api/public/version.ts": "sha256:a0e9680baf0700f6716d068920d21c470034b70aa4461ab38f1d02f25bf5c49b",
+    "src/routes/api/public/welcome-email.ts": "sha256:7c43c10a2208def04bdb041fb120dec648d210a385bd68b4d2dfc751d4fdce82"
+  }
+}

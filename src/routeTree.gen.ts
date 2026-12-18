@@ -12,7 +12,9 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ApiPublicOrderStatusRouteImport } from './routes/api/public/order-status'
 import { Route as ApiPublicOrdersRouteImport } from './routes/api/public/orders'
+import { Route as ApiPublicTradelinesRouteImport } from './routes/api/public/tradelines'
 import { Route as ApiPublicVerifyPaymentRouteImport } from './routes/api/public/verify-payment'
+import { Route as ApiPublicVersionRouteImport } from './routes/api/public/version'
 import { Route as ApiPublicWelcomeEmailRouteImport } from './routes/api/public/welcome-email'
 
 const IndexRoute = IndexRouteImport.update({
@@ -30,9 +32,19 @@ const ApiPublicOrdersRoute = ApiPublicOrdersRouteImport.update({
   path: '/api/public/orders',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicTradelinesRoute = ApiPublicTradelinesRouteImport.update({
+  id: '/api/public/tradelines',
+  path: '/api/public/tradelines',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicVerifyPaymentRoute = ApiPublicVerifyPaymentRouteImport.update({
   id: '/api/public/verify-payment',
   path: '/api/public/verify-payment',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicVersionRoute = ApiPublicVersionRouteImport.update({
+  id: '/api/public/version',
+  path: '/api/public/version',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicWelcomeEmailRoute = ApiPublicWelcomeEmailRouteImport.update({
@@ -45,14 +57,18 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/api/public/order-status': typeof ApiPublicOrderStatusRoute
   '/api/public/orders': typeof ApiPublicOrdersRoute
+  '/api/public/tradelines': typeof ApiPublicTradelinesRoute
   '/api/public/verify-payment': typeof ApiPublicVerifyPaymentRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
   '/api/public/welcome-email': typeof ApiPublicWelcomeEmailRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/api/public/order-status': typeof ApiPublicOrderStatusRoute
   '/api/public/orders': typeof ApiPublicOrdersRoute
+  '/api/public/tradelines': typeof ApiPublicTradelinesRoute
   '/api/public/verify-payment': typeof ApiPublicVerifyPaymentRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
   '/api/public/welcome-email': typeof ApiPublicWelcomeEmailRoute
 }
 export interface FileRoutesById {
@@ -60,7 +76,9 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/api/public/order-status': typeof ApiPublicOrderStatusRoute
   '/api/public/orders': typeof ApiPublicOrdersRoute
+  '/api/public/tradelines': typeof ApiPublicTradelinesRoute
   '/api/public/verify-payment': typeof ApiPublicVerifyPaymentRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
   '/api/public/welcome-email': typeof ApiPublicWelcomeEmailRoute
 }
 export interface FileRouteTypes {
@@ -69,21 +87,27 @@ export interface FileRouteTypes {
     | '/'
     | '/api/public/order-status'
     | '/api/public/orders'
+    | '/api/public/tradelines'
     | '/api/public/verify-payment'
+    | '/api/public/version'
     | '/api/public/welcome-email'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/api/public/order-status'
     | '/api/public/orders'
+    | '/api/public/tradelines'
     | '/api/public/verify-payment'
+    | '/api/public/version'
     | '/api/public/welcome-email'
   id:
     | '__root__'
     | '/'
     | '/api/public/order-status'
     | '/api/public/orders'
+    | '/api/public/tradelines'
     | '/api/public/verify-payment'
+    | '/api/public/version'
     | '/api/public/welcome-email'
   fileRoutesById: FileRoutesById
 }
@@ -91,7 +115,9 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ApiPublicOrderStatusRoute: typeof ApiPublicOrderStatusRoute
   ApiPublicOrdersRoute: typeof ApiPublicOrdersRoute
+  ApiPublicTradelinesRoute: typeof ApiPublicTradelinesRoute
   ApiPublicVerifyPaymentRoute: typeof ApiPublicVerifyPaymentRoute
+  ApiPublicVersionRoute: typeof ApiPublicVersionRoute
   ApiPublicWelcomeEmailRoute: typeof ApiPublicWelcomeEmailRoute
 }
 
@@ -118,11 +144,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicOrdersRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/tradelines': {
+      id: '/api/public/tradelines'
+      path: '/api/public/tradelines'
+      fullPath: '/api/public/tradelines'
+      preLoaderRoute: typeof ApiPublicTradelinesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/verify-payment': {
       id: '/api/public/verify-payment'
       path: '/api/public/verify-payment'
       fullPath: '/api/public/verify-payment'
       preLoaderRoute: typeof ApiPublicVerifyPaymentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/version': {
+      id: '/api/public/version'
+      path: '/api/public/version'
+      fullPath: '/api/public/version'
+      preLoaderRoute: typeof ApiPublicVersionRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/welcome-email': {
@@ -139,7 +179,9 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ApiPublicOrderStatusRoute: ApiPublicOrderStatusRoute,
   ApiPublicOrdersRoute: ApiPublicOrdersRoute,
+  ApiPublicTradelinesRoute: ApiPublicTradelinesRoute,
   ApiPublicVerifyPaymentRoute: ApiPublicVerifyPaymentRoute,
+  ApiPublicVersionRoute: ApiPublicVersionRoute,
   ApiPublicWelcomeEmailRoute: ApiPublicWelcomeEmailRoute,
 }
 export const routeTree = rootRouteImport
