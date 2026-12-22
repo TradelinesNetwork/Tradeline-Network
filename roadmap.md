@@ -21,4 +21,4 @@
 - [x] Phone app foundation: branded iPhone/Android app with tradeline browsing, listing detail and saved cart, fed by the website's shared inventory at exact prices.
 - [ ] Phone app: connect account verification so live listings load (waits for the app's account client, created at the start of the next request), then confirm browse → detail → cart in Quick view.
 - [ ] Phone app: sign-in and sign-up with website accounts, AU info, payment and confirmation, My orders, profile with account deletion, support links, privacy screen.
-- [ ] Decide what to do with the primary auto loan/mortgage packages (advertised as backdated and CPN-compatible); they are left out of the phone app.
+- [ ] Decide what to do with the primary auto loan/mortgage packages (advertised as backdated and CPN-compatible); they are left out of the phone app.- [x] Keyword targeting: one primary keyword per public page in KEYWORD_MAP.md, placed in title, H1, first 100 words, a section heading and image text where the page has them; planned pages listed, sitemap and robots untouched.
