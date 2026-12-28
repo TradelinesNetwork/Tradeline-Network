@@ -24,7 +24,7 @@ for (const [keyword, page] of rows) {
 }
 
 for (const [keyword, page, , , status] of rows) {
-  if (!status.startsWith("Live")) continue;
+  if (!status || !status.startsWith("Live")) continue;
   const raw = readFileSync(`public/${page}`, "utf8");
   const k = norm(keyword);
   const has = (s) => norm(s).includes(k);

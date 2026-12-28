@@ -39,7 +39,19 @@ Each keyword below is reserved so no live page takes it as a primary target. Unt
 | are tradelines legal | are-tradelines-legal.html | Informational | resources.html | Planned |
 | do tradelines work | do-tradelines-work.html | Informational | resources.html | Planned |
 | tradeline scam | how-to-spot-a-tradeline-scam.html | Informational | resources.html | Planned |
-| tradelines FAQ | faq.html | Informational | resources.html | Planned. The sitemap and several menus already point to faq.html, which does not exist. |
+| tradelines FAQ | faq.html | Informational | resources.html | Planned. The sitemap still points to faq.html, which does not exist; menu links now go to resources.html#faq. |
+
+## Question headings
+
+Each question heading opens with a direct answer of 40 to 60 words, then details.
+
+- What is a tradeline on a credit report? (resources.html)
+- What is an authorized user tradeline? (resources.html)
+- How much do tradelines cost? (resources.html)
+- Can you boost a credit score fast? (resources.html)
+- Are tradelines legal? (resources.html)
+- Do lenders count authorized user accounts? (resources.html)
+- What makes a qualifying card? (sell.html)
 
 ## Upkeep
 
